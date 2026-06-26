@@ -1,0 +1,15 @@
+<div class="queue-page">
+  <div class="queue-card">
+    <div class="queue-header">IT 05-3</div>
+    <div class="queue-body">
+      <button class="btn-primary" (click)="onResetQueue()">
+        ล้างคิว
+      </button>
+      <p class="queue-label">หมายเลขคิวปัจจุบัน</p>
+      <h1 class="queue-number">{{ currentQueueNumber }}</h1>
+      <button class="btn-primary" (click)="onBackToTakeQueue()">
+        กลับไปหน้ารับบัตรคิว
+      </button>
+    </div>
+  </div>
+</div>

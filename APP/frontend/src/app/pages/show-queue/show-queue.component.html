@@ -1,0 +1,15 @@
+<div class="queue-page">
+  <div class="queue-card">
+    <div class="queue-header">IT 05-2</div>
+    <div class="queue-body">
+      <p class="queue-label">หมายเลขคิว</p>
+      <h1 class="queue-number">{{ result?.queueNumber }}</h1>
+      <p class="queue-datetime" *ngIf="result?.issuedAt">
+        วันที่ : {{ result?.issuedAt | date:'dd/MM/yyyy' }} เวลา {{ result?.issuedAt | date:'HH:mm' }} น.
+      </p>
+      <button class="btn-primary" (click)="onBackToTakeQueue()">
+        กลับไปหน้ารับบัตรคิว
+      </button>
+    </div>
+  </div>
+</div>
